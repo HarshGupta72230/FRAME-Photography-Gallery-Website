@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FRAME - Visual Stories</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span>F</span> FRAME.
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#gallery" class="nav-btn">
+            Explore Gallery <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <button class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                <span class="dot"></span>
+                THE ART OF PHOTOGRAPHY
+            </span>
+
+            <h1>
+                Every Picture <br>
+                Tells a <span>Story.</span>
+            </h1>
+
+            <p>
+                Explore a collection of beautiful moments,
+                breathtaking landscapes and extraordinary
+                perspectives captured through the lens.
+            </p>
+
+            <a href="#gallery" class="primary-btn">
+                Explore Collection
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200"
+                alt="Beautiful mountain landscape"
+            >
+
+            <div class="image-caption">
+                <span>01 / FEATURED SHOT</span>
+                <h3>Into The Wild</h3>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>CURATED VISUAL EXPERIENCES</span>
+            <span>SCROLL TO DISCOVER ↓</span>
+        </div>
+
+    </section>
+
+
+    <!-- Gallery Section -->
+    <main class="gallery-section" id="gallery">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-label">OUR COLLECTION</span>
+                <h2>Explore The <span>Gallery.</span></h2>
+                <p>A collection of moments worth remembering.</p>
+            </div>
+
+            <div class="gallery-count">
+                <strong id="totalCount">12</strong>
+                <span>PHOTOGRAPHS</span>
+            </div>
+
+        </div>
+
+
+        <!-- Category Filters -->
+        <div class="filter-bar">
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="architecture">Architecture</button>
+                <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+                <button class="filter-btn" data-filter="travel">Travel</button>
+            </div>
+
+            <span class="filter-info">
+                <i class="fa-solid fa-sliders"></i> FILTER COLLECTION
+            </span>
+
+        </div>
+
+
+        <!-- Image Grid -->
+        <div class="gallery-grid" id="galleryGrid">
+
+            <!-- Images are added using JavaScript -->
+
+        </div>
+
+        <div class="gallery-footer">
+            <p>END OF COLLECTION — MORE STORIES COMING SOON.</p>
+        </div>
+
+    </main>
+
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+            <span class="section-label">BEHIND THE LENS</span>
+
+            <h2>
+                Photography is the art of
+                <span>freezing time.</span>
+            </h2>
+
+            <p>
+                FRAME is a visual collection created to celebrate
+                the beauty of our world. From peaceful landscapes
+                to incredible architecture, every frame has a story
+                waiting to be discovered.
+            </p>
+
+            <a href="#gallery" class="text-link">
+                Discover More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="about-decoration">
+            <i class="fa-solid fa-camera-retro"></i>
+            <span>CAPTURE. CREATE. INSPIRE.</span>
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo"><span>F</span> FRAME.</a>
+
+        <p>© 2026 FRAME. All Rights Reserved.</p>
+
+        <a href="#home" class="back-top">
+            BACK TO TOP ↑
+        </a>
+    </footer>
+
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeLightbox">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <button class="lightbox-nav prev-btn" id="prevBtn">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="lightbox-content">
+
+            <img src="" alt="Preview" id="lightboxImage">
+
+            <div class="lightbox-caption">
+                <div>
+                    <span id="lightboxCategory">CATEGORY</span>
+                    <h3 id="lightboxTitle">Image Title</h3>
+                </div>
+
+                <span id="imageCounter">01 / 12</span>
+            </div>
+
+        </div>
+
+        <button class="lightbox-nav next-btn" id="nextBtn">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
